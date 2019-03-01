@@ -4,7 +4,7 @@ Summer Terr '19 starts on June 11 - lets get rollin'
 * Data to be collected from Phish.net API
 * Stored in either a local or cloud hosted relational database
 * Data features to include:
-  * Setlists - songs + song durations
+  * Setlists: songs + song durations
   * Shows
   * Dates
   * Venues
