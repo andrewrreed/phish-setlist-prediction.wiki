@@ -1,16 +1,14 @@
-# Project Roadmap
-
 Summer Terr '19 starts on June 11 - lets get rollin'
 
 ## Data Sourcing
 * Data to be collected from Phish.net API
 * Stored in either a local or cloud hosted relational database
 * Data features to include:
- * Setlists - songs + song durations
- * Shows
- * Dates
- * Venues
- * etc
+  * Setlists - songs + song durations
+  * Shows
+  * Dates
+  * Venues
+  * etc
 
 ## Modeling Tasks
 * Prior to a show, predict the entire sequence of songs in that show (opener --> setbreak --> encore)
