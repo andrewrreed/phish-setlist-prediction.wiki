@@ -1,1 +1,2 @@
 * ML Workflow and Architecture Best Practices: https://www.gartner.com/binaries/content/assets/events/keywords/catalyst/catus8/preparing_and_architecting_for_machine_learning.pdf
+* Requests Library Docs: http://docs.python-requests.org/en/master/user/quickstart/
